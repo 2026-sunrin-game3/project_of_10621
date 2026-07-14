@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 public class PlayerInput : MonoBehaviour
 {
     private PlayerMovement movement;
+    PlayerAnimator animator;
     PlayerBattle battle;
 
     public Vector2 axis;
@@ -11,7 +12,9 @@ public class PlayerInput : MonoBehaviour
     {
         movement = GetComponent<PlayerMovement>();
         battle = GetComponent<PlayerBattle>();
+        animator = GetComponent<PlayerAnimator>();
     }
+    
     public void OnMove(InputValue value)
     {
         Vector2 axis_ = value.Get<Vector2>();
@@ -23,12 +26,16 @@ public class PlayerInput : MonoBehaviour
     {
         return axis.x != 0 || axis.y != 0;
     }
+    
     public void OnJump()
     {
-        movement.Jump();
+        if(movement.Jump());
+            animator.Jump();
     }
+    
     public void OnAttack()
     {
         battle.Attack();
+        animator.Play("Attack1");
     }
 }
