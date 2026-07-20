@@ -38,4 +38,7 @@ public class PlayerInput : MonoBehaviour
         battle.Attack();
         animator.Play("Attack1");
     }
+    public void OnDash(){
+        battle.Dash((int)animator.direction);
+    }
 }

@@ -72,6 +72,8 @@ public class EntityStat : MonoBehaviour
 
         foreach (Buff buff in buffs)
         {
+            if(buff.key!=key)
+                continue;
             switch (buff.mathType)
             {
                 case MathType.Increase : increase -= buff.Value; break;
