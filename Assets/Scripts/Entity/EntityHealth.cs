@@ -1,4 +1,3 @@
-
 using System;
 using System.Collections.Generic;
 using UnityEngine;
@@ -11,7 +10,7 @@ public class EntityHealth : MonoBehaviour
 
     public bool isDeath;
 
-    public struct Context
+    public class Context
     {
         public float damage;
         public EntityHealth attacker;
@@ -22,7 +21,7 @@ public class EntityHealth : MonoBehaviour
     List<Action<Context>> onGiveDamageEv = new();
     List<Action<Context>> onDeathEv = new();
 
-    void Start()
+    void Start()    
     {
         stat = GetComponent<EntityStat>();
         ResetHealth();

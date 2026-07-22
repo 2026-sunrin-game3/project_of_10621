@@ -76,7 +76,7 @@ public class EntityStat : MonoBehaviour
                 continue;
             switch (buff.mathType)
             {
-                case MathType.Increase : increase -= buff.Value; break;
+                case MathType.Increase : increase += buff.Value; break;
                 case MathType.Decrease: increase -= buff.Value; break;
                 case MathType.Add: value += buff.Value; break;
                 case MathType.Remove: value -= buff.Value; break;

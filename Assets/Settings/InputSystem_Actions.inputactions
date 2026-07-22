@@ -97,7 +97,7 @@
                     "initialStateCheck": false
                 },
                 {
-                    "name": "Skill1",
+                    "name": "skill1",
                     "type": "Button",
                     "id": "c82f6d3b-7129-4ef8-bf78-72d7e8137a22",
                     "expectedControlType": "",
@@ -506,7 +506,7 @@
                 {
                     "name": "",
                     "id": "770b1e1d-d85f-4022-bde6-fe442748e111",
-                    "path": "<Keyboard>/q",
+                    "path": "<Keyboard>/leftShift",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -521,7 +521,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Skill1",
+                    "action": "skill1",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
